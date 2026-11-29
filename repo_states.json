@@ -546,9 +546,9 @@
       "html_url": "https://github.com/pdfminer/pdfminer.six",
       "description": "Community maintained fork of pdfminer - we fathom PDF",
       "stargazers_count": 6082,
-      "state": "UNREVIEWED",
+      "state": "PENDING",
       "last_commit": "2024-12-28T16:46:36.505301",
-      "issue_number": null
+      "issue_number": 124
     },
     "rougier/matplotlib-cheatsheet": {
       "name": "matplotlib-cheatsheet",
