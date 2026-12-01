@@ -556,9 +556,9 @@
       "html_url": "https://github.com/rougier/matplotlib-cheatsheet",
       "description": "Matplotlib 3.1 cheat sheet. ",
       "stargazers_count": 2902,
-      "state": "UNREVIEWED",
+      "state": "PENDING",
       "last_commit": "2024-12-28T16:46:52.300173",
-      "issue_number": null
+      "issue_number": 125
     },
     "vizzuhq/ipyvizzu": {
       "name": "ipyvizzu",
